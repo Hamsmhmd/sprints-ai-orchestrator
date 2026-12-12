@@ -1,5 +1,14 @@
 # Sprints Multi-Agent AI Career & Assessment Orchestrator
 
+A multi-agent AI system built with LangGraph that answers learner questions from course material, grades Python code in a secure sandbox, and recommends job placements from database records. Top-partner recommendations (e.g. Fawry) pause for human approval.
+
+**Tech:** Python, LangGraph, LangChain, ChromaDB, Pydantic, SQLite
+
+**Docs:** [Technical report](docs/technical_report.pdf) | [Slides](docs/final_presentation.pptx)
+
+> Runs without an API key in test mode.
+
+---
 Graduation project - *Agentic AI Engineering with LangGraph*. A stateful orchestrator-worker system:
 
 | Agent | Job | Key patterns |
